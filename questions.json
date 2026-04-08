@@ -1,0 +1,81 @@
+{
+  "heading": "SE6_Descriptive Writing Part 1(MCQs)",
+  "topics": [
+    {
+      "heading": "Descriptive Writing Part 1(MCQs)",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the following sentence using the most appropriate word:<br><b><i>After hours of debate, the committee reached a ______ agreement that could easily fall apart under pressure.</i></b>"
+    ],
+    "options": [
+      {"text": "ebbed"},
+      {"text": "tenuous"},
+      {"text": "evanescing"},
+      {"text": "suspect"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the word “evanescing”?"
+    ],
+    "options": [
+      {"text": "Gradually becoming stronger"},
+      {"text": "Remaining constant over time"},
+      {"text": "Fading or disappearing quickly"},
+      {"text": "Causing suspicion in others"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the sentence with the correct word:<br><b><i>By the time the team reached the finals, their confidence had ______ after a series of unexpected losses.</i></b>"
+    ],
+    "options": [
+      {"text": "ebbed"},
+      {"text": "tenuous"},
+      {"text": "suspect"},
+      {"text": "evanescing"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "In which sentence is “suspect” used as a noun?"
+    ],
+    "options": [
+      {"text": "The officer began to suspect that something was wrong."},
+      {"text": "They suspect the results may not be accurate."},
+      {"text": "The police arrested the main suspect late at night."},
+      {"text": "I suspect he will arrive late to the meeting."}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Complete the sentence using the most appropriate word:<br><b><i>The witness began to ______ that the story he had been told was not entirely true.</i></b>"
+    ],
+    "options": [
+      {"text": "tenuous"},
+      {"text": "evanescing"},
+      {"text": "suspect"},
+      {"text": "ebbed"}
+    ],
+    "answer": 2
+  }
+
+]
+
+
+
+
+    }
+  ]
+}
